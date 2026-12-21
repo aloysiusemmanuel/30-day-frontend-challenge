@@ -13,7 +13,7 @@ body {
   padding: 40px;
   border-bottom: 1px solid #ccc;
 }
-.practice-box {
+.about-box {
   width: 150px;
   height: 100px;
   background-color: lightblue;
@@ -79,7 +79,7 @@ body {
 
 .box-one {
   background-color: darkslateblue;
-  z-index: 2; /* Higher z-index puts Box 1 in front of Box 2 */
+  z-index: 2;
 }
 
 .box-two {
