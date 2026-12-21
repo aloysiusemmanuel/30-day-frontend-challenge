@@ -22,12 +22,16 @@
 }
 
 .social{
-   display: inline-block;
-   padding: 20px;
+   display: flex;
+   justify-content: space-between;
+   padding: 15px;
 }
 
 .social a{
-    padding: 5px;
+    padding: 10px;
     text-decoration: none;
-    color: blue;
+    color: white;
+    background-color: rgba(6, 6, 6, 0.471);
+    border-radius: 5px;
+    margin: auto;
 }
