@@ -1,0 +1,119 @@
+body{
+    background-color: aliceblue;
+}
+
+.logo{
+    color: white;
+    font-family: "Montserrat", "Lora";
+    font-weight: bolder;
+    text-decoration: none;
+    font-size: 25px;
+}
+
+#aloy{
+    color: blueviolet;
+}
+
+.navbar{
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: rgb(253, 252, 250);
+    border-radius: 8px;
+}
+
+.nav-ul{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    list-style: none;
+    font-family: "Montserrat", sans-serif;
+    font-weight: bold;
+    padding-left: 0;
+    padding: 2px;
+    color: rgb(233, 9, 9);
+}
+
+.nav-ul a{
+    text-decoration: none;
+    color: rgb(233, 9, 9) ;
+}
+
+#brand{
+    color: coral;
+    font-family: "Lora";
+}
+
+.hero{
+    height: 80vh;
+    border-radius: 30px;
+    margin-top: 10px;
+    padding: 10px;
+    font-family: "Merriweather";
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.5)),
+        url("images/web.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+h1{
+    color: white;
+    text-align: center;
+}
+
+.hero-section{
+    padding: 20px;
+    text-align: center;
+}
+
+.hero-section p{
+    color: white;
+    font-size: 40px;
+    padding-top: 80px;
+}
+
+#dot{
+    color: red;
+}
+
+.service{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 4rem;
+    font-family: "Lora", sans-serif;
+}
+
+
+.service-cards{
+    flex: 1 1 250px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 30px;
+    background-color: #fcfbfb;
+    text-align: center;
+}
+
+.service-cards img{
+    width: 15rem;
+    height: 15rem;
+    border-radius: 100%;
+}
+
+.service-cards h3{
+    font-size: 2rem;
+    color: rgba(189, 62, 62, 0.907);
+}
+
+.service-cards p{
+    border: 1px solid #e0dbdb;
+    padding: 1rem;
+    border-radius: 1rem;
+    text-align: center;
+    color: rgb(123, 118, 118);
+    background-color: white;
+}
