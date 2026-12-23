@@ -1,0 +1,131 @@
+/* Global Reset & Base Typography (Step 7: rem units) */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 1rem; /* 16px base */
+  line-height: 1.5;
+  color: #222;
+}
+
+h1{
+    text-align: center;
+}
+
+/* Step 4: Fluid Images */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 20px;
+}
+
+
+
+/* Step 7: Relative Container Widths */
+.container {
+  width: 90%;
+  max-width: 75rem; /* 1200px */
+  margin: 0 auto;
+  padding: 1.5rem 0;
+}
+
+/* Step 3: Base Mobile-First Styles (375px) */
+.navbar {
+  display: flex;
+  flex-direction: column; /* Stacked navbar */
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background-color: #f4f4f4;
+}
+
+.nav-ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.nav-li{
+    list-style: none;
+}
+
+.nav-li a{
+    text-decoration: none;
+}
+
+.gallery {
+  
+  grid-template-columns: 1fr;  /* One-column gallery */
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+
+.card {
+  width: 100%; /* Full-width cards */
+  border: 1px solid #ddd;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  margin: auto;
+}
+
+.cards{
+    display: grid;
+    gap: 1rem;
+    margin: auto;
+}
+
+/* Step 5: Tablet Breakpoint (768px) */
+@media (min-width: 768px) {
+  .navbar {
+    display: flex;
+    flex-direction: row; /* Navbar back in a row */
+    justify-content: space-between;
+    padding: 1rem 2rem;
+  }
+
+  .navbar {
+  justify-content: center;      
+  }
+
+  .nav-ul {
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, 1fr); /* 2-column gallery */
+  }
+}
+
+/* Step 6: Desktop Breakpoint (1024px) */
+@media (min-width: 1024px) {
+  body {
+    font-size: 1.125rem; 
+  }
+
+  .container {
+    max-width: 1200px; /* Maximum page width */
+  }
+
+  .cards {
+    grid-template-columns: repeat(3, 1fr); /* 3-column gallery */
+  }
+
+  .navbar{
+    padding: 2rem;
+    justify-content: center;      
+  }
+
+
+
+}
