@@ -1,4 +1,4 @@
-/* Global Reset & Base Typography (Step 7: rem units) */
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -8,7 +8,7 @@
 body {
   font-family: "Montserrat", sans-serif;
   font-weight: 600;
-  font-size: 1rem; /* 16px base */
+  font-size: 1rem; 
   line-height: 1.5;
   color: #222;
 }
@@ -17,7 +17,7 @@ h1{
     text-align: center;
 }
 
-/* Step 4: Fluid Images */
+
 img {
   max-width: 100%;
   height: auto;
@@ -25,9 +25,6 @@ img {
   border-radius: 20px;
 }
 
-
-
-/* Step 7: Relative Container Widths */
 .container {
   width: 90%;
   max-width: 75rem; /* 1200px */
