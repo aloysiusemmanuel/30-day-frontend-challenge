@@ -37,13 +37,13 @@ a:hover{
 }
 
 a:focus-visible{
-    outline: 2px solid green;
+    outline: 2px solid rgb(19, 20, 19);
     outline-offset: 4px;
     border-radius: 3px;
 }
 
 a:active{
-    color: greenyellow;
+    color: rgb(125, 204, 7);
 }
 
 
