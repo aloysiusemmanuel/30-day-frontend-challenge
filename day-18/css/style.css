@@ -1,0 +1,294 @@
+body{
+    background-color: #f4f7fb;
+    padding: 20px;
+    width: 100%;
+    align-items: center;
+}
+
+h1, h2, h3, h4, h5, h6{
+    font-family: "Merriweather", serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-weight: 900;
+    letter-spacing: 0.1rem;
+    color: #333;
+}
+
+p, a{
+    font-family: "Montserrat", serif;
+    color: #666;
+    line-height: 1.6;
+    font-size: 1.3rem;
+}
+
+:root{
+    --primary: #1758b7;
+    --accent: #ffd52e;
+    --text: #1a1a1a;
+}
+
+a{
+    text-decoration: none;
+    font-weight: 500;
+}
+
+a:hover{
+    color: red;
+}
+
+a:focus-visible{
+    outline: 2px solid green;
+    outline-offset: 4px;
+    border-radius: 3px;
+}
+
+a:active{
+    color: greenyellow;
+}
+
+
+
+li{
+    font-family: "Montserrat", serif;
+    color: #666;
+    line-height: 1.4;
+    font-size: 18px;
+}
+
+header, footer{
+    background-color: #f2eeed;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+main{
+    padding: 20px;
+}
+
+.card{
+    display: flex;
+    justify-content: space-between;
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 10px 15px;
+    margin: 20px 10px;
+    
+    
+}
+
+
+
+figure img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 20px;
+}
+
+
+figure{
+  
+   margin: 20px 0;
+}
+
+figcaption{
+    font-family: "Montserrat", sans-serif;
+    color: #666;
+    text-align: center;
+}
+
+#main-title{
+    width: 100%;
+    border: 1px solid #c6c2c2;
+    border-radius: 30px;
+    padding: 5px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background-color: #f2eeed;
+}
+
+nav a{
+    font-size: 18px;
+    color: #3498db;
+}
+
+nav li{
+    display: inline-block;
+    margin-right: 15px;
+}
+
+form{
+   max-width: 600px;
+   width: 90%;
+   margin: 40px auto;
+}
+
+.form-section{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    align-items: center;
+}
+
+.form-section h1{
+    text-align: center;
+}
+
+fieldset{
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin: 20px;
+    padding: 20px;
+}
+
+form{
+    background-image: url(../images/my\ picture.jpeg);
+    background-size: cover;
+    background-position: center;
+    background-color: #cccccc;
+    background-blend-mode: darken;
+    border-radius: 20px;
+}
+form legend{
+    font-family: "Montserrat", sans-serif;
+    color: #333;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+form input[type="text"], form input[type="email"], form textarea{
+    width: 95%;
+    padding: 10px;
+    margin-bottom: 30px;
+    margin-right: 10px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+form label{
+    display: block;
+    margin-bottom: 10px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: bold;
+    color: #4c4a4a;
+}
+
+form button[type="send"]{
+    background-color: green;
+    color: white;
+    padding: 15px 40px;
+    border: none;
+    margin: 10px;
+    border-radius: 4px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.1rem;
+}
+
+form button[type="send"]:hover {
+    background-color: #0b2a6b;
+    transform: translateY(-2px);
+
+}
+
+form button[type="reset"]:hover {
+    background-color: #a40d60;
+    transform: translateY(-2px);
+
+}
+
+form button[type="reset"]{
+    background-color: red;
+    color: white;
+    padding: 15px 40px;
+    border: none;
+    margin: 10px;
+    border-radius: 4px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.1rem;
+}
+
+.form-btn{
+    display: flex;
+    justify-content: space-between;
+}
+
+.social-connect{
+    text-align: center;
+    margin: 20px auto;
+}
+
+.social-connect p{
+    color: white;
+}
+
+.social-icons{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.education-main{
+    background-color: rgb(255, 254, 253);
+    text-align: center;
+    padding: 20px;
+}
+
+.education-main p{
+    font-family: "Montserrat" sans-serif;
+    font-size: 18px;
+}
+
+.main-section-one, .main-section-two{
+    padding: 30px;
+    margin-bottom: 30px;
+
+}
+
+table{
+    margin-left: auto;
+    margin-right: auto;
+}
+.main-table td{
+    font-family: "Montserrat", sans-serif;
+    font-size: 18px;
+    color: #626161;
+    align-content: center;
+}
+
+.eduction-list ol{
+    text-align: left;
+    width: fit-content;
+    margin: 0 auto;
+    list-style-position: outside;
+}
+
+.eduction-list li{
+    padding: 10px;
+    margin: 20px;
+}
+
+
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+
+}
+
+
+.gallery img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin: auto;
+}
+
+.gallery .featured{
+    grid-column: span 2;
+}
