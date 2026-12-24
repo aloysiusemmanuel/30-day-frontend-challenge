@@ -46,13 +46,30 @@ a:active{
     color: rgb(125, 204, 7);
 }
 
+.about-ul{
+    margin: auto;
+}
 
+ul, li{
+    text-align: center;
+    list-style-position: inside;
+    margin: 0 auto;
+    
+}
 
 li{
     font-family: "Montserrat", serif;
     color: #666;
     line-height: 1.4;
     font-size: 18px;
+}
+
+section{
+    padding: 20px;
+    text-align: center;
+    border: 0.5px solid rgb(199, 194, 194);
+    border-radius: 10px;
+    margin: 20px 10px;
 }
 
 header, footer{
