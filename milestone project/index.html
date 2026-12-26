@@ -5,15 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="TS Academy milestone frontend milestone project">
     <meta name="Author" content="Aloysius Emmanuel">
-    <link rel="shortcut icon" href="images/icon.png" type="png">
+    <link rel="icon" href="images/icon.png" type="png">
     <title>Milestone Project</title>
 </head>
 <body>
     <header>
 
         <nav>
-            <span>Aloysius</span> <img src="images/logo_2.png" alt="">
+            <img src="images/logo_2.png" alt="">
         </nav>
+
+        <hr>
 
         <section class="hero">
 
@@ -24,8 +26,8 @@
                 Understand the palnets not just by name, but by measurable facts. From size and mass to gravity and density, this page breaks down the solar syatem in a clear, data-driven way.
             </p>
 
-            <a href="#">Explore the data</a>&ensp;
-            <a href="#">Contact Us</a>
+            <a href="#data">Explore the data</a>&ensp;
+            <a href="#contact">Contact Us</a>
 
         </section>
 
@@ -60,9 +62,215 @@
             <p>
                 Each planet in our solar system has unique physical characteristics. Visual comparisons help highlights how vastly different terrestrial planets are from gas and ice giants
             </p>
+            <figure>
+                <img src="images/planets.jpg" alt="planets" width="650px">
+                <figcaption>
+                    The Planets in the orbits in the Space
+                </figcaption>
+            </figure>
+            
+        </section>
 
-            <img src="images/planets.jpg" alt="planets">
+        <hr>
+
+        <section id="data">
+
+            <h2>
+                Planetary Facts at a Glance
+            </h2>
+
+            <p>
+                Below is a comparative table of major planets in our solar system. The data highlights key physical properties used by astronomers and researchers worldwide.
+            </p>
+
+            <table border="1" cellspacing="0" cellpadding="10" width="50%">
+
+                <caption>
+                    Data about the planets of our solar system (Planetary facts taken from Nasa)
+                </caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col" colspan="2">
+                            
+                        </th>
+                         <th scope="col">
+                            Name
+                        </th>
+                         <th scope="col">
+                            Mass (1024kg)
+                        </th>
+                         <th scope="col">
+                            Diameter (km)
+                        </th>
+                         <th scope="col">
+                            Density (kg/m3)
+                        </th>
+                         <th scope="col">
+                            Gravity (m/s2)
+                        </th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <th scope="row" rowspan="4" colspan="2">Terrestrial</th>
+                        <td>Mercury</td>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5,427</td>
+                        <td>3.7</td>
+                    </tr>
+                    <tr>
+                        <td>Venus</td>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5,427</td>
+                        <td>3.7</td>
+                    </tr>
+                    <tr>
+                        <td>Earth</td>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5,427</td>
+                        <td>3.7</td>
+                    </tr>
+                    <tr>
+                        <td>Mars</td>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5,427</td>
+                        <td>3.7</td>
+                    </tr>
+                    <tr>
+                        <th scope="row" rowspan="4">Jovian Planets</th>
+                        <th scope="row" rowspan="2">Gas Giants</th>
+                        <td>Jupiter</td>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5,427</td>
+                        <td>3.7</td>
+                    </tr>
+                    <tr>
+                        <td>Saturn</td>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5,427</td>
+                        <td>3.7</td>
+                    </tr>
+                    <tr>
+                        <th scope="row" rowspan="2">Ice Giants</th>
+                        <td>Uranus</td>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5,427</td>
+                        <td>3.7</td>
+                    </tr>
+                    <tr>
+                        <td>Neptune</td>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5,427</td>
+                        <td>3.7</td>
+                    </tr>
+                    <tr>   
+                        <th scope="row" colspan="2">Dwarf Planets</th>
+                        <td>Pluto</td>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5,427</td>
+                        <td>3.7</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <section>
+
+            <form action="#" id="contact">
+
+                <h2>
+                    Have Questions About Planetary Science?
+                </h2>
+
+                <p>
+                    Interested in learning more about space, astonomy, or how planetary data is collected and analyzed?
+                </p>
+
+                <caption>
+                    Reach out and we'll get back to you.
+                </caption>
+            
+                <fieldset>
+                    <label for="fullname">Full Name</label>
+                    <input type="text" name="fullname" maxlength="20" placeholder="Full name" required> <br><br>
+
+                    <label for="email">Email</label>
+                    <input type="email" name="email" id="" placeholder="email" required><br><br>
+
+                    <label for="city">City</label>
+                    <select name="city" id="" required>
+                        <option value="nigeria">Lekki</option>
+                        <option value="nigeria">VI</option>
+                        <option value="nigeria">Ikorodu</option>
+                        <option value="nigeria">Ikeja</option>
+                        <option value="nigeria">Aja</option>
+                        <option value="nigeria">Surulere</option>
+                        <option value="nigeria">Maryland</option>
+                    </select><br><br>
+
+                    <label for="phone">Phone</label>
+                    <input type="text" inputmode="tel" maxlength="11" name="phone" id="" placeholder="Please eneter a valid phone number" required><br><br>
+                    
+                    <label for="message">Message</label>
+                    <textarea name="message" id="message" cols="30" rows="5" maxlength="100" placeholder="Enter your message" required></textarea><br>
+                    <span>100 characters</span><br><br>
+
+
+                    <p>How should we contact you</p>
+                    <input type="radio" name="contact" value="phone"><label for="phone">Phone</label>
+                    <input type="radio" name="contact" value="email"><label for="email">Email</label>
+                    <input type="radio" name="contact" value="both"><label for="both">Both</label>
+
+                    <p>How did you hear about us?</p>
+                    <input type="checkbox" name="about_us" id="friend" checked><label for="friend">Friend</label>
+                    <input type="checkbox" name="about_us" id="TSAcademy"><label for="TSAcademy">TS Academy</label>
+                    <input type="checkbox" name="about_us" id="others"><label for="others">Others</label>
+                    
+                </fieldset>
+                <br>
+                <button type="submit">Submit</button>
+
+            </form>
         </section>
     </main>
+        <hr>
+
+        <footer>
+            <section>
+        
+                <h2>
+                    About
+                </h2>
+                
+                <nav>
+                    <ul>
+                        <li><a href="#">Planetary Facts</a></li>
+                        <li><a href="#">Gallery</a></li>
+                        <li><a href="#">World Record</a></li>
+                        <li><a href="#">Guides</a></li>
+                    </ul>
+                </nav>
+                <hr>
+
+                <p>&copy;<span>2026</span> <span>Aloysius Emmanuel.</span> <span>Designed by Aloysius</span> All rights reserved</p>
+
+                <p>
+                    <span><a href="#">Privacy & Policy</a></span> <span><a href="#">Terms & Conditions</a></span>
+                </p>
+            </section>
+        </footer>
 </body>
 </html>
