@@ -235,14 +235,14 @@ img{
   margin-bottom: 10px;
 }
 
-.grid-3,
+.grid-1,
 .grid-2 {
   display: grid;
   gap: 1.25rem;
   margin-top: 1.6rem;
 }
 
-.grid-3 {
+.grid-1 {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
@@ -441,8 +441,15 @@ fieldset{
     padding: 1.35rem;
   }
 
-  .grid-3,
+  .grid-1 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  
   .grid-2 {
+    display: grid;
     grid-template-columns: 1fr;
     gap: 1rem;
   }
@@ -462,7 +469,9 @@ fieldset{
     padding-block: 3rem;
   }
 
+  
   .hero {
+    display: grid;
     grid-template-columns: 1fr;
     gap: 1.75rem;
     padding-top: 3rem;
@@ -472,7 +481,8 @@ fieldset{
     max-width: 18ch;
   }
 
-  .grid-3 {
+  .grid-1 {
+    display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
@@ -489,7 +499,6 @@ fieldset{
   }
 }
 
-/* Respect reduced-motion preferences */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
