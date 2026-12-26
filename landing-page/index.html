@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personalised online and local tutoring in maths, sciences(Physics and Mathematics), exam preparation.">
+  <meta name="author" content="Aloysius Emmanuel">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="icon" href="images/logo.avif" type="image/x-icon">
+  <title>Emmelac Tutoring — 1-on-1 &amp; Group Lessons</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav" aria-label="Main navigation">
+      
+      <a class="brand" href="#">
+        <img src="images/logo.avif" alt="logo" class="logo">
+        Emmelac Tutor
+      </a>
+
+      <input class="menu-checkbox" type="checkbox" id="menu-toggle">
+      <label class="menu-toggle" for="menu-toggle" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </label>
+
+      <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#subjects">Subjects</a>
+        <a href="#pricing">Pricing</a>
+        <a class="btn nav-btn" href="#booking">Book a Trial Session</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="container hero">
+      <div class="hero-content">
+        <p class="eyebrow">Personalised. Measurable progress.</p>
+        <h1>Calm, focused. <br><span class="h1_span">Building real confidence</span>.</h1>
+        <p class="hero-description">I will take your child on a 1-on-1 online and local sessions in maths, Physics, Chemistry, and exam Prep, tailored to your child’s pace.</p>
+        <a href="#booking" class="btn">Book a Trial Session</a>
+      </div>
+
+      <aside class="hero-img" aria-label="Emmelac tutoring a student ">
+        <figure class="aside-figure">
+          <img src="images/emmelac.png" alt="emmelac tutoring" id="hero-img" >
+        </figure>
+      </aside>
+    </section>
+
+    <section class="hero-box" aria-label="Tutoring benefits">
+      <img src="images/web.jpg" alt="learning online" id="hero-image">
+      <h2>Learning support that fits your family</h2>
+        <ul>
+          <li>✓ Flexible weekday and weekend slots</li>
+          <li>✓ Online whiteboard or in-person home visits</li>
+          <li>✓ Weekly parent progress summaries</li>
+          <li>✓ Exam preparation: WAEC, JAMB, IGCSE and SAT</li>
+        </ul>
+    </section>
+
+    <section id="subjects" class="container section">
+      <h2>What We Cover</h2>
+      <p class="sub">Structured weekly support or targeted exam sprints.</p>
+
+      <div class="grid-3">
+        <article class="card">
+          <img src="images/maths.jpg" alt="Mathematics">
+          <h3>Maths</h3>
+          <p>Foundations, algebra, geometry, and calculus with step-by-step reasoning.</p>
+        </article>
+        <article class="card">
+          <img src="images/physics.jpg" alt="Physics">
+          <h3>Physics</h3>
+          <p>Biology, chemistry, and physics concept reviews and guided problem-solving.</p>
+        </article>
+        <article class="card">
+          <img src="images/chemistry.jpg" alt="chemistry">
+          <h3>Chemistry</h3>
+          <p>Comprehension, essays, grammar, and effective study habits.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="pricing" class="container section">
+      <h2>Simple Plans</h2>
+      <p class="sub">Clear options for consistent learning support.</p>
+
+      <div class="grid-2">
+        <article class="card pricing-card">
+          <h3>Single Session</h3>
+          <p class="price">₦15,000</p>
+          <p>One 60-minute 1-on-1 lesson with session notes.</p>
+        </article>
+        <article class="card pricing-card">
+          <h3>Monthly Bundle</h3>
+          <p class="price">₦55,000</p>
+          <p>Four 60-minute sessions plus homework check-ins.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="booking" class="container section">
+      <h2>Request a Session</h2>
+      <p class="sub">Share your child’s grade, subject, and preferred times.</p>
+
+      <form class="booking-form" action="#" method="get">
+        <legend>
+          Fill This Form
+        </legend>
+        <fieldset>
+        <label for="name">Parent or student name</label>
+        <input id="name" name="name" type="text" placeholder="Enter your name" required>
+
+        <label for="contact">WhatsApp number or email</label>
+        <input id="contact" name="contact" type="text" placeholder="Enter your contact details" required>
+
+        <label for="subject">Subject</label>
+        <select id="subject" name="subject">
+          <option value="">Chose your subject</option>
+          <option>Maths</option>
+          <option>Physics</option>
+          <option>Chemistry</option>
+          <option>Exam Preparation</option>
+        </select>
+
+        <label for="notes">Goals or schedule notes</label>
+        <textarea id="notes" name="notes" rows="4" placeholder="Tell us about the student's goals and availability"></textarea>
+
+        </fieldset>
+        <button class="btn" type="submit">Send Request</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+
+    <div class="social-icons">
+      <a href="#">
+        <img src="images/facebook.png" alt="facebook">
+      </a>
+
+      <a href="#">
+        <img src="images/twitter.png" alt="twitter">
+      </a>
+
+      <a href="#">
+        <img src="images/github.png" alt="github">
+      </a>
+    </div>
+
+    <p>© 2026 Emmelac Tutoring. All rights reserved.</p>
+  </footer>
+</body>
+</html>
