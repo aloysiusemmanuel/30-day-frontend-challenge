@@ -36,7 +36,7 @@
     <hr>
 
     <main>
-        <section>
+        <section class="planetary_video">
 
             <h2>
                 How Planetary Data Helps Us Understand Space
@@ -46,15 +46,15 @@
                 Planetary science goes beyond images. Comparing <strong>mass</strong>, <strong>diameter</strong>, and <strong>density</strong>, we gain insight into how planets from, behave, and interact within the solar system
             </p>
 
-            <video width="640" height="360" controls autoplay muted>
+            <video width="640" height="360" controls autoplay muted loop>
                 <source src="images/planetary.mp4" type="video/mp4">
-                Sorry, your browser does not support theHTML video tag.
+                Sorry, your browser does not support the HTML video tag.
             </video>
         </section>
 
         <hr>
 
-        <section>
+        <section class="planetary_visuals">
             <h2>
                 Visualizing the Difference Between Planets
             </h2>
@@ -63,7 +63,7 @@
                 Each planet in our solar system has unique physical characteristics. Visual comparisons help highlights how vastly different terrestrial planets are from gas and ice giants
             </p>
             <figure>
-                <img src="images/planets.jpg" alt="planets" width="650px">
+                <img src="images/planets.jpg" alt="planets" width="650px" height="400px">
                 <figcaption>
                     The Planets in the orbits in the Space
                 </figcaption>
@@ -73,7 +73,7 @@
 
         <hr>
 
-        <section id="data">
+        <section class="data_table" id="data">
 
             <h2>
                 Planetary Facts at a Glance
@@ -187,9 +187,9 @@
 
         <hr>
 
-        <section>
+        <section class="form">
 
-            <form action="#" id="contact">
+            <form action="#" method="post" id="contact">
 
                 <h2>
                     Have Questions About Planetary Science?
@@ -205,24 +205,50 @@
             
                 <fieldset>
                     <label for="fullname">Full Name</label>
-                    <input type="text" name="fullname" maxlength="20" placeholder="Full name" required> <br><br>
+                    <input 
+                        type="text" 
+                        name="fullname" 
+                        id="fullname" 
+                        minlength="10" 
+                        maxlength="20" 
+                        placeholder="Full name" 
+                        required
+                    > <br><br>
 
                     <label for="email">Email</label>
-                    <input type="email" name="email" id="" placeholder="email" required><br><br>
+                    <input 
+                        type="email" 
+                        name="email" 
+                        id="email" 
+                        placeholder="email" 
+                        required
+                    ><br><br>
 
                     <label for="city">City</label>
-                    <select name="city" id="" required>
-                        <option value="nigeria">Lekki</option>
-                        <option value="nigeria">VI</option>
-                        <option value="nigeria">Ikorodu</option>
-                        <option value="nigeria">Ikeja</option>
-                        <option value="nigeria">Aja</option>
-                        <option value="nigeria">Surulere</option>
-                        <option value="nigeria">Maryland</option>
+                    <select name="city" id="city" required>
+                        <option value="">Choose a city</option>
+                        <option value="aba">Aba</option>
+                        <option value="abuja">Abuja</option>
+                        <option value="maryland">Maryland</option>
+                        <option value="lekki">Lekki</option>
+                        <option value="victoria_island">VI</option>
+                        <option value="ikorodu">Ikorodu</option>
+                        <option value="ikeja">Ikeja</option>
+                        <option value="aja">Aja</option>
+                        <option value="surulere">Surulere</option>
+                        <option value="maryland">Maryland</option>
                     </select><br><br>
 
                     <label for="phone">Phone</label>
-                    <input type="text" inputmode="tel" maxlength="11" name="phone" id="" placeholder="Please eneter a valid phone number" required><br><br>
+                    <input 
+                        type="text" 
+                        inputmode="tel" 
+                        maxlength="11" 
+                        name="phone" 
+                        id="phone" 
+                        placeholder="Please eneter a valid phone number" 
+                        required
+                    ><br><br>
                     
                     <label for="message">Message</label>
                     <textarea name="message" id="message" cols="30" rows="5" maxlength="100" placeholder="Enter your message" required></textarea><br>
@@ -249,7 +275,7 @@
         <hr>
 
         <footer>
-            <section>
+            <section class="footer_section">
         
                 <h2>
                     About
