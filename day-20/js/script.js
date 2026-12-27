@@ -24,3 +24,9 @@ console.log('Subtraction:', '10 - 3 =', 10 - 3);    // 7
 console.log('Multiplication', '20 * 3 = ', 20*3);   // 60
 console.log('Division:', '30/3 = ', 30/3);      // 10
 console.log('Remaider:', '24 % 7 = ', 24 % 7)   // 3
+
+//working out my age from when i was born
+const dob = 1985;
+const presentYear = 2026;
+myAge = presentYear - dob;
+console.log(myAge)
