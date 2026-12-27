@@ -3,6 +3,8 @@ console.log("Hello, JavaScript");
 const myName = "Aloysius Emmanuel"; //variable about myself
 let myAge = 30; //variable about my age
 
+console.log('My name is ', myName, 'and I am ', myAge, 'years old');
+
 const myString = "Dog"; // variable of type string
 const myNumber = 10; // variable of type number 
 const isSevenOdd = true; // variable of type true
