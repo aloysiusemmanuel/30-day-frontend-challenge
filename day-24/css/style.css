@@ -1,0 +1,17 @@
+button{
+    color: white;
+    border: none;
+    background-color: blue;
+    padding: 0.25rem 0.5rem;
+    border-radius: 3px;
+}
+
+.hightlight{
+    color: teal;
+    background-color: rgb(220, 204, 204);
+    padding: 5px;
+}
+
+.mood {
+    background-color: #fff9c4;
+}
