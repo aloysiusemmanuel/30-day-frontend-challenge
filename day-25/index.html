@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Day 25 of the 30 day frontend Challenge - Events and form Handling">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Day 25 on Events and Form Handling in JavaScript</title>
+</head>
+<body>
+    <div class="container">
+    <section>
+        <h1 id="counter">Counter</h1>
+        <p id="display">0</p>
+        <div class="btns">
+            <button class="btn" id="add">+</button><button class="btn" id="subtract">-</button><button class="btn" id="reset">Reset</button>
+        </div>
+    </section>
+
+    <section id="live-section">
+        <h2>
+            Live Greeting
+        </h2>
+        <input type="text" id="inputtext" placeholder="Enter Your Name...">
+        <p id="showtext"></p>
+    </section>
+
+    <section>
+        <h2 id="signup-h2">Sign Up</h2>
+        <form id="signup-form" class="signup-form">
+            <div class="form-input">
+            <input type="text" name="fullname" id="input-fullname" placeholder="enter your fulll name" class="input-fullname">
+            <input type="email" name="email" id="input-email" placeholder="enter your email" class="input-fullname">
+            </div>
+            <button type="submit" id="submit-form">submit</button>
+        </form>
+        <p id="the-message"></p>
+    </section>
+    </div>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+* {
+    box-sizing: border-box;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    margin: 0 auto;
+    width: 100%;
+    justify-content: center;
+    gap: 20px;
+}
+
+section{
+    background-color: rgba(219, 235, 198, 0.901);
+    width: 100%;
+    padding: 2.4rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+   
+    
+
+}
+
+h1{
+    font-size: 3rem;
+    margin: 2rem;
+    text-align: center;
+}
+
+h2{
+    font-size: 2rem;
+    margin: 3rem;
+    padding-top: 2rem;
+    text-align: center;
+}
+
+p{
+    font-size: 2rem;
+    text-align: center;
+}
+
+.btns{
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+
+
+.btn{
+    
+    padding: 0.25rem;
+    margin: auto;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    margin: 0.1rem;
+    
+}
+
+#add{
+    background-color: blue;
+    padding: 0.5rem 2rem;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+#subtract{
+    background-color: red;
+    padding: 0.5rem 2rem;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+#reset{
+    background-color: darkgray;
+    padding: 0.5rem 2rem;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+input{
+    width: 100%;
+    max-width: 100%;
+    padding: 0.52rem 0.56rem;
+    margin-left: 2rem;
+    margin-bottom: 1rem;
+    font-size: 16px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 10px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    
+}
+
+#submit-form{
+    width: 100%;
+    color: white;
+    background-color: rgb(3, 32, 3);
+    padding: 1rem 2rem;
+    font-weight: bold;
+    font-size: 1rem;
+    display: block;
+    margin: 0 auto;
+    border-radius: 0.4rem;
+
+}
+
+.signup-form{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.input-fullname{
+    width: 100%;
+    max-width: 300px;
+    margin: 0;
+    box-sizing: border-box;
+    margin-top: 0.5rem;
+}
+
+.success {
+    color: green;
+    font-weight: bold;
+}
+
+.error {
+    color: red;
+    font-weight: bold;
+}
+
+#signup-h2{
+    margin: 0;
+    margin-bottom: 1rem;
+
+}
+
+#the-message{
+    font-size: 1.4rem;
+    font-weight: lighter;
+    margin: 1rem;
+}
+
