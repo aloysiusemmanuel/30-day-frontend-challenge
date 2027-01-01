@@ -1,0 +1,156 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Verdana, Tahoma, sans-serif, sans-serif;
+  background-color: #e2e3d0;
+  color: #b85b0a;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 12px
+}
+
+
+.app-container {
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 480px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  font-size: 1.5rem;
+  margin-bottom: 16px;
+  text-align: center;
+  color: #1a202c;
+}
+
+
+.input-group {
+  display: flex;
+  gap: 8px;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 10px 12px;
+  font-size: 1rem;
+  border: 2px solid #e3e6ea;
+  border-radius: 6px;
+  min-width: 0; /* Prevents flex overflow on 375px screens */
+}
+
+input[type="text"]:focus {
+  outline: none;
+  border-color: #cea731;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+#add-btn {
+  background-color: #ce9231;
+  color: #ffffff;
+  padding: 10px 16px;
+}
+
+#add-btn:hover {
+  background-color: #e7be44;
+}
+
+/* Validation error message */
+.error-text {
+  color: #e53e3e;
+  font-size: 0.8rem;
+  margin-top: 6px;
+  min-height: 20px;
+}
+
+/* Status bar */
+.task-display {
+  margin: 12px 0;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e2e8f0;
+  font-weight: 550;
+  font-size: 0.95rem;
+  color: #c16d06;
+}
+
+/* Task list items */
+.task-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  background-color: #edf1f5;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+}
+
+.task-text {
+  flex: 1;
+  word-break: break-word;
+}
+
+/* Applied via classList when a task is completed */
+.task-item.completed .task-text {
+  text-decoration: line-through;
+  color: #a0aec0;
+}
+
+.task-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.done-btn {
+  background-color: #38a169;
+  color: white;
+  padding: 6px 10px;
+  font-size: 0.85rem;
+}
+
+.done-btn:hover {
+  background-color: #2f855a;
+}
+
+.delete-btn {
+  background-color: #e53e3e;
+  color: white;
+  padding: 6px 10px;
+  font-size: 0.85rem;
+}
+
+.delete-btn:hover {
+  background-color: #c53030;
+}
+
+footer {
+  margin-top: 24px;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #718096;
+}
+

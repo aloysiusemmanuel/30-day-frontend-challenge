@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="day 26 JavaScript Mini Project">
+    <meta name="Author" content="Aloysius Emmanuel">
+    <meta name="keyword" content="JavaScript, software development, tech">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Day 26 JavaScript Mini Project</title>
+</head>
+<body>
+    <main class="app-container">
+    <h1>My To-Do List</h1>
+
+    <!-- Form for adding new tasks -->
+    <form id="task-form" novalidate>
+      <div class="input-group">
+        <input 
+          type="text" 
+          id="task-input" 
+          placeholder="What is your to-do list today?" 
+          aria-label="New task"
+        >
+        <button type="submit" id="add-btn">Add list</button>
+      </div>
+
+      <!-- This is where the error message will show-->
+      <p id="error-message" class="error-text" aria-live="polite"></p>
+    </form>
+
+    <!-- This is where the remaining tasks shows -->
+    <div class="task-display">
+      <p id="tasks-left">Remaining To-do item(s) Today: 0</p>
+    </div>
+
+    <!-- This is where the items will be rendered -->
+    <ul id="task-list" class="task-list"></ul>
+  </main>
+
+  <footer>
+    <p>To-do List &bull; JS Mini Project &COPY;2026 Aloysius</p>
+  </footer>
+
+  
+
+  
+  
+
+    <script src="js/script.js"></script>
+</body>
+</html>
